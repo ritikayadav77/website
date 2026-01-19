@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f8; /* off-white */
+    color: #333;
+}
+
+/* Navbar */
+nav {
+    background-color: #102f34;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    margin: 0 18px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Full Screen Home */
+.home-bg {
+    min-height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.home-bg h1 {
+    font-size: 42px;
+    margin-bottom: 40px;
+}
+
+.home-bg p {
+    font-size: 18px;
+    width: 60%;
+}
+
+/* Sections */
+section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 40px;
+    background-color: #ffffff;
+    border-radius: 10px;
+}
+section h1 {
+    text-align: center;
+    margin-bottom: 70px;
+}
+
+section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Image */
+img {
+    width: 100px;
+    border-radius: 10px;
+    display: block;
+    
+}
+
+/* Lists */
+ul {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+/* Footer */
+footer {
+    background-color: #ff8c00; /* orange */
+    color: white;
+    text-align: center;
+    padding: 18px;
+    font-size: 15px;
+}
